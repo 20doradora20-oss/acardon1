@@ -90,7 +90,7 @@ body {
 }
 
 .faq__description {
-  margin: 0 0 12px;
+  margin: 0 0 11px;
   max-width: 430px;
   font-size: 15px;
   font-weight: 400;
@@ -107,13 +107,6 @@ body {
 
 .faq__item {
   border-bottom: 1px solid var(--line);
-}
-
-.faq__question {
-  margin: 0;
-  font-size: inherit;
-  font-weight: inherit;
-  line-height: inherit;
 }
 
 .faq__trigger {
